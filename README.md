@@ -3772,6 +3772,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-11-30】[Jetsku / KytyPS5](https://github.com/Jetsku/KytyPS5) - Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
 * 【2026-11-20】[intrinsic-ai / intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core) - Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.
 * 【2026-11-19】[incoai / splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
 * 【2026-11-17】[Helldez / BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) - Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
