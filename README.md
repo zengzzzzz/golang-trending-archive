@@ -595,6 +595,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[substratusai / kubeai](https://github.com/substratusai/kubeai) - Private Open AI on Kubernetes
 ## Python
 
+* 【2026-12-08】[DefectDojo / django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) - Open-Source Unified Vulnerability Management, DevSecOps & ASPM
+* 【2026-12-08】[jaredpalmer / kev](https://github.com/jaredpalmer/kev) - Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
 * 【2026-12-07】[nickrunning / wechat-selkies](https://github.com/nickrunning/wechat-selkies) - 基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。
 * 【2026-12-06】[Jakeschincariol / instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
 * 【2026-12-05】[nextlevelbuilder / ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
@@ -1514,6 +1516,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[Zeyi-Lin / HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。
 ## Java
 
+* 【2026-12-08】[Leviidev / Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
 * 【2026-12-06】[MorpheApp / morphe-patches](https://github.com/MorpheApp/morphe-patches) - Morphe Patches
 * 【2026-12-06】[SysAdminDoc / HushGram](https://github.com/SysAdminDoc/HushGram) - HushGram v0.0.23: Morphe patches for Instagram that hide ads, suggested posts and much more. 212 patches for Instagram 457.0.0.55.73.
 * 【2026-11-18】[TelegramMessenger / Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) - Telegram for Android source
@@ -3425,6 +3428,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[xszyou / Fay](https://github.com/xszyou/Fay) - Fay is an open-source digital human framework integrating language models and digital characters. It offers retail, assistant, and agent versions for diverse applications like virtual shopping guides, broadcasters, assistants, waiters, teachers, and voice or text-based mobile assistants.
 ## C
 
+* 【2026-12-08】[effekseer / Effekseer](https://github.com/effekseer/Effekseer) - 
 * 【2026-12-07】[bmdhacks / malisx2](https://github.com/bmdhacks/malisx2) - Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
 * 【2026-12-06】[ROCm / hrx-system](https://github.com/ROCm/hrx-system) - HRX: Hip Runtime Extended, and Loom
 * 【2026-12-05】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
@@ -3797,6 +3801,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-12-08】[phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) - Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
 * 【2026-12-06】[yuan278501381 / Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.
 * 【2026-12-05】[kunkundi / crossdesk](https://github.com/kunkundi/crossdesk) - A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 * 【2026-11-30】[Jetsku / KytyPS5](https://github.com/Jetsku/KytyPS5) - Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
