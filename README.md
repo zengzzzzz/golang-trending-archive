@@ -53,6 +53,7 @@ To get started with the Golang Trending Archive, follow these steps:
 
 ## Go
 
+* 【2026-12-13】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
 * 【2026-12-12】[wpsec / ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
 * 【2026-12-11】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 * 【2026-12-11】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
@@ -602,6 +603,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[substratusai / kubeai](https://github.com/substratusai/kubeai) - Private Open AI on Kubernetes
 ## Python
 
+* 【2026-12-13】[Wan-Video / Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models
 * 【2026-12-11】[google-research / harness2](https://github.com/google-research/harness2) - 
 * 【2026-12-11】[usemoss / moss](https://github.com/usemoss/moss) - Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.
 * 【2026-12-10】[majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
@@ -1526,6 +1528,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[Zeyi-Lin / HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。
 ## Java
 
+* 【2026-12-13】[xwtk / hmg_nemesis](https://github.com/xwtk/hmg_nemesis) - Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
 * 【2026-12-12】[KyleBeep / Legacy-Connector](https://github.com/KyleBeep/Legacy-Connector) - Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.2, 1.4.7, 1.20.1 and Beta 1.7.3 (alpha). Translated at load time.
 * 【2026-12-10】[LiteLDev / LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - The launcher for Minecraft: Bedrock Edition on Android
 * 【2026-12-09】[ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
@@ -2043,6 +2046,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[alibaba / fastjson2](https://github.com/alibaba/fastjson2) - 🚄 FASTJSON2 is a Java JSON library with excellent performance.
 ## Typescript
 
+* 【2026-12-13】[simonlin1212 / Vibe-Research](https://github.com/simonlin1212/Vibe-Research) - Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks.
+* 【2026-12-13】[AgnesAI-Labs / agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) - Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.
 * 【2026-12-12】[spin311 / epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
 * 【2026-12-12】[Prism-Shadow / penguin-harness](https://github.com/Prism-Shadow/penguin-harness) - 🐧 Self-Evolving Harness OS for RSI
 * 【2026-12-12】[lidge-jun / opencodex](https://github.com/lidge-jun/opencodex) - Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
@@ -2917,6 +2922,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[actions / toolkit](https://github.com/actions/toolkit) - The GitHub ToolKit for developing GitHub Actions.
 ## Javascript
 
+* 【2026-12-13】[neomjs / neo](https://github.com/neomjs/neo) - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.
 * 【2026-12-12】[bohr109 / cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) - Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.
 * 【2026-12-12】[piotrmocko / mzd-v74-tweaks](https://github.com/piotrmocko/mzd-v74-tweaks) - Modifications of Mazda MZD Connect infotainment system version 74.00.324
 * 【2026-12-11】[serhii-londar / open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
@@ -3833,6 +3839,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-12-13】[ndeadly / MissionControl](https://github.com/ndeadly/MissionControl) - Use controllers from other consoles natively on your Nintendo Switch via Bluetooth. No dongles or other external hardware neccessary.
+* 【2026-12-13】[freriadoc / Avalon](https://github.com/freriadoc/Avalon) - Fast llama.cpp fork for MoE models on one consumer GPU, experts in RAM: Qwen3.8-Flash-Next (98 t/s on an RX 7900 XT) and Qwen4-35B-A3B (151 t/s on an RX 7900 XT, 120 t/s on a 12 GB RTX 4070)
 * 【2026-12-12】[SunshineStream / Sunshine](https://github.com/SunshineStream/Sunshine) - Self-hosted game stream host for Moonlight.
 * 【2026-12-10】[LingCore / WinShun](https://github.com/LingCore/WinShun) - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
 * 【2026-12-08】[phforner0 / Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) - Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
