@@ -2975,6 +2975,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[actions / toolkit](https://github.com/actions/toolkit) - The GitHub ToolKit for developing GitHub Actions.
 ## Javascript
 
+* 【2026-12-25】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
 * 【2026-12-23】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 * 【2026-12-22】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 * 【2026-12-21】[aston314 / hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) - 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.
@@ -3529,6 +3530,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[xszyou / Fay](https://github.com/xszyou/Fay) - Fay is an open-source digital human framework integrating language models and digital characters. It offers retail, assistant, and agent versions for diverse applications like virtual shopping guides, broadcasters, assistants, waiters, teachers, and voice or text-based mobile assistants.
 ## C
 
+* 【2026-12-25】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
 * 【2026-12-23】[AOMediaCodec / SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2) - SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.
 * 【2026-12-23】[Zagitta / gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 * 【2026-12-22】[onomondo / onomondo-uicc](https://github.com/onomondo/onomondo-uicc) - Onomondo UICC - a software implementation of SIM/UICC/USIM
@@ -3918,6 +3920,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-12-25】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
 * 【2026-12-22】[IPADS-SAI / Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) - MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
 * 【2026-12-21】[ARMSX2 / ARMSX3](https://github.com/ARMSX2/ARMSX3) - Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224
 * 【2026-12-21】[ZimengXiong / PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
@@ -4353,6 +4356,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[mortennobel / cpp-cheatsheet](https://github.com/mortennobel/cpp-cheatsheet) - Modern C++ Cheatsheet
 ## All language
 
+* 【2026-12-25】[google-gemini / demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
+* 【2026-12-25】[x119 / OpenIHU](https://github.com/x119/OpenIHU) - Take control of your Volvo.
 * 【2026-12-23】[Jakubantalik / transitions.dev](https://github.com/Jakubantalik/transitions.dev) - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 * 【2026-12-22】[anomalyco / rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 * 【2026-12-22】[MengTo / Skills](https://github.com/MengTo/Skills) - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
