@@ -53,6 +53,8 @@ To get started with the Golang Trending Archive, follow these steps:
 
 ## Go
 
+* 【2026-12-27】[89luca89 / distrobox](https://github.com/89luca89/distrobox) - Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox
+* 【2026-12-27】[margbug01 / OpenBar](https://github.com/margbug01/OpenBar) - OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
 * 【2026-12-23】[aoci-spec / aoci-code](https://github.com/aoci-spec/aoci-code) - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
 * 【2026-12-23】[armanlife / arman-vpn-client](https://github.com/armanlife/arman-vpn-client) - Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 * 【2026-12-21】[Silo-Server / silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
@@ -617,6 +619,11 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[substratusai / kubeai](https://github.com/substratusai/kubeai) - Private Open AI on Kubernetes
 ## Python
 
+* 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
+* 【2026-12-27】[dgunning / edgartools](https://github.com/dgunning/edgartools) - Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.
+* 【2026-12-27】[googlecolab / colab-mcp](https://github.com/googlecolab/colab-mcp) - An MCP server for interacting with Google Colab
+* 【2026-12-27】[yushui2022 / Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+* 【2026-12-27】[gptme / gptme](https://github.com/gptme/gptme) - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
 * 【2026-12-26】[googlecolab / google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes
 * 【2026-12-26】[nv-tlabs / kimodo](https://github.com/nv-tlabs/kimodo) - Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 * 【2026-12-26】[sergebulaev / linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
@@ -2086,6 +2093,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[alibaba / fastjson2](https://github.com/alibaba/fastjson2) - 🚄 FASTJSON2 is a Java JSON library with excellent performance.
 ## Typescript
 
+* 【2026-12-27】[LodyAI / Lody](https://github.com/LodyAI/Lody) - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
+* 【2026-12-27】[reactive-resume / reactive-resume](https://github.com/reactive-resume/reactive-resume) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 * 【2026-12-24】[vercel-labs / zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
 * 【2026-12-23】[chatfire-AI / huobao-drama](https://github.com/chatfire-AI/huobao-drama) - 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video"
 * 【2026-12-23】[l0ng-ai / openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
@@ -2980,6 +2989,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[actions / toolkit](https://github.com/actions/toolkit) - The GitHub ToolKit for developing GitHub Actions.
 ## Javascript
 
+* 【2026-12-27】[MyLuxy / overdrive](https://github.com/MyLuxy/overdrive) - Overdrive, a PS5 homebrew game store with 3,000+ games.
 * 【2026-12-26】[lemomo-ai / lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 * 【2026-12-25】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
 * 【2026-12-23】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
@@ -3536,6 +3546,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[xszyou / Fay](https://github.com/xszyou/Fay) - Fay is an open-source digital human framework integrating language models and digital characters. It offers retail, assistant, and agent versions for diverse applications like virtual shopping guides, broadcasters, assistants, waiters, teachers, and voice or text-based mobile assistants.
 ## C
 
+* 【2026-12-27】[drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server
+* 【2026-12-27】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
 * 【2026-12-25】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
 * 【2026-12-23】[AOMediaCodec / SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2) - SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.
 * 【2026-12-23】[Zagitta / gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
@@ -3926,6 +3938,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-12-27】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
+* 【2026-12-27】[EstebanPdN / twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
 * 【2026-12-25】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
 * 【2026-12-22】[IPADS-SAI / Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) - MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
 * 【2026-12-21】[ARMSX2 / ARMSX3](https://github.com/ARMSX2/ARMSX3) - Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224
