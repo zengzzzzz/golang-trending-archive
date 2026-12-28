@@ -619,6 +619,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[substratusai / kubeai](https://github.com/substratusai/kubeai) - Private Open AI on Kubernetes
 ## Python
 
+* 【2026-12-28】[DenisSergeevitch / ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
 * 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
 * 【2026-12-27】[dgunning / edgartools](https://github.com/dgunning/edgartools) - Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.
 * 【2026-12-27】[googlecolab / colab-mcp](https://github.com/googlecolab/colab-mcp) - An MCP server for interacting with Google Colab
@@ -1566,6 +1567,7 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[Zeyi-Lin / HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。
 ## Java
 
+* 【2026-12-28】[MostafaXS1 / artcraft-android](https://github.com/MostafaXS1/artcraft-android) - 
 * 【2026-12-23】[apache / maven-surefire](https://github.com/apache/maven-surefire) - Apache Maven Surefire
 * 【2026-12-22】[simbasjungles / free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
 * 【2026-12-22】[dromara / fast-request](https://github.com/dromara/fast-request) - IntelliJ IDEA plugin Fast Request
@@ -2093,6 +2095,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-09-01】[alibaba / fastjson2](https://github.com/alibaba/fastjson2) - 🚄 FASTJSON2 is a Java JSON library with excellent performance.
 ## Typescript
 
+* 【2026-12-28】[anhao / ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) - Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
+* 【2026-12-28】[bex-co / beancount-io](https://github.com/bex-co/beancount-io) - 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.
 * 【2026-12-27】[LodyAI / Lody](https://github.com/LodyAI/Lody) - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
 * 【2026-12-27】[reactive-resume / reactive-resume](https://github.com/reactive-resume/reactive-resume) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 * 【2026-12-24】[vercel-labs / zerolang](https://github.com/vercel-labs/zerolang) - The toolchain for agent-written machine code
@@ -3546,6 +3550,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[xszyou / Fay](https://github.com/xszyou/Fay) - Fay is an open-source digital human framework integrating language models and digital characters. It offers retail, assistant, and agent versions for diverse applications like virtual shopping guides, broadcasters, assistants, waiters, teachers, and voice or text-based mobile assistants.
 ## C
 
+* 【2026-12-28】[Cyridd / cmpunlocker](https://github.com/Cyridd/cmpunlocker) - Unlock the NVIDIA CMP 40HX on Linux and Windows: RT cores, Tensor/compute, PCIe Gen3 x16, display outputs (DP + DVI-D), +2 SM, 8 GiB ReBAR and a Vulkan slowdown fix. No VBIOS flashing.
+* 【2026-12-28】[ps5-payload-dev / sdk](https://github.com/ps5-payload-dev/sdk) - An SDK for PS5 payloads that uses dynamic linking
 * 【2026-12-27】[drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server
 * 【2026-12-27】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
 * 【2026-12-25】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
@@ -3938,6 +3944,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[haad / proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy. Supported auth-types: "user/pass" for SOCKS4/5, "basic" for HTTP.
 ## C++
 
+* 【2026-12-28】[keepvaibin / nebula](https://github.com/keepvaibin/nebula) - A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.
+* 【2026-12-28】[bpx03 / QEngine](https://github.com/bpx03/QEngine) - Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.
 * 【2026-12-27】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
 * 【2026-12-27】[EstebanPdN / twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
 * 【2026-12-25】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
@@ -4376,6 +4384,8 @@ To get started with the Golang Trending Archive, follow these steps:
 * 【2024-11-01】[mortennobel / cpp-cheatsheet](https://github.com/mortennobel/cpp-cheatsheet) - Modern C++ Cheatsheet
 ## All language
 
+* 【2026-12-28】[HeyPuter / everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
+* 【2026-12-28】[lusor-ai / lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 * 【2026-12-26】[ccch1mneyyy / dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 * 【2026-12-26】[ccch1mneyyy / dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 * 【2026-12-25】[google-gemini / demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
